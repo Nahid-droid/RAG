@@ -1,0 +1,73 @@
+ID: DOC001
+Title: Project: Simulation of a Small-Scale Wind Turbine
+Date: 2024-11-01
+Tags: [energy, simulation, LabVIEW]
+Text:
+The purpose of the small-scale wind turbine simulation is to evaluate aerodynamic power, rotor speed, and output under load. The model has three main blocks: airflow model (wind speed profile), rotor and generator model (torque and drive system), and control/feedback block (pitch and generator load). Simulation results allow comparison of maximum power point tracking (MPPT) strategies.
+Input parameters: rotor diameter, air density, speed curve. Outputs: RPM, output power (W), mechanical torque (Nm).
+
+ID: DOC002
+Title: Arduino — Summary of Digital and Analog Pins
+Date: 2025-01-15
+Tags: [arduino, microcontroller, education]
+Text:
+Digital pins on the Arduino board are used for digital input/output (HIGH/LOW). Analog pins (ADC) read voltage signals from sensors, typically with 10-bit or 12-bit resolution. Each pin has a maximum voltage and current limit — usually 5V/3.3V and about 20–40 mA. PWM pins can simulate analog output for LED dimming or motor speed control.
+
+ID: DOC003
+Title: Data Preparation for RAG Systems (Short Guide)
+Date: 2025-06-10
+Tags: [machine-learning, rag, nlproc]
+Text:
+RAG data preparation includes document normalization, cleaning, and chunking. Each document must include metadata such as id, title, creation date, and topic tags. The recommended chunk size is 200–400 tokens (around 150–300 words). Additionally, semantically group related documents and remove duplicates. Assign a unique id to each chunk and store it in a vector database.
+
+ID: DOC004
+Title: FAQ — Process Automation Engineering at University
+Date: 2023-09-05
+Tags: [education, faq, automation]
+Text:
+Q: What is process automation?
+A: It is the field that uses sensors, actuators, PLC/SCADA systems, and control algorithms to monitor and manage industrial processes.
+Q: Which software tools are important?
+A: LabVIEW, PLC programming (Ladder Logic), SCADA, MATLAB, and Python are essential.
+
+ID: DOC005
+Title: Product Manual — “Smart Sensor X100” (Short)
+Date: 2024-04-20
+Tags: [product, sensor, industry]
+Text:
+The Smart Sensor X100 measures temperature and humidity, communicates data via Modbus TCP, and supports a 4–20 mA output. Installation: mount securely, ensure IP65 protection, and set the Modbus address between 1 and 247. Refer to the wiring and pinout documentation for details.
+
+ID: DOC006
+Title: Legal Brief — Responsibility and Data Protection
+Date: 2022-12-12
+Tags: [law, privacy, gdpr]
+Text:
+During data collection, principles of transparency, purpose limitation, and data minimization must be followed. Anonymize sensitive information and avoid unauthorized sharing. Implement local consent and access control mechanisms to comply with data protection regulations.
+
+ID: DOC007
+Title: Case Study — Pest Recognition with EfficientNet
+Date: 2024-05-30
+Tags: [ml, computer-vision, project]
+Text:
+This project used the EfficientNet architecture for identifying plant pests. Data augmentation, transfer learning, and class weighting were applied to handle class imbalance. The model achieved around 92% top-1 accuracy. Deployment: converted to ONNX and optimized for edge devices.
+
+ID: DOC008
+Title: Quick Note — Neural Network Overfitting and Regularization
+Date: 2024-07-18
+Tags: [ml, neural-networks]
+Text:
+Overfitting occurs when a model learns training data too well, reducing test performance. Regularization methods include L1/L2 penalties, dropout, early stopping, and data augmentation. Each method’s effect depends on its hyperparameters.
+
+ID: DOC009
+Title: Summary — Huawei AI Certification Experience
+Date: 2024-10-31
+Tags: [certificate, ai, experience]
+Text:
+The Huawei AI certification covers fundamental ML concepts, model building, and practical applications. Labs focus on model development and inference optimization. The certification demonstrates practical AI skills and strengthens a candidate’s technical resume.
+
+ID: DOC010
+Title: Local Resource — Baku Higher Oil School: Process Automation
+Date: 2024-10-31
+Tags: [university, course, local]
+Text:
+The Process Automation Engineering program at Baku Higher Oil School focuses on sensor technologies, control systems, and industrial programming. Students gain hands-on experience with LabVIEW and PLCs through real-world projects.
